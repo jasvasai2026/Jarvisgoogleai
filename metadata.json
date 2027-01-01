@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis",
+  "description": "Minimal monochrome voice assistant with a 3D Fibonacci orb, offline wake word, Gemini Live conversation, and Android phone control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

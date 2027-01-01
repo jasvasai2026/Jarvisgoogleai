@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Jarvis</string>
+    <string name="accessibility_service_description">Lets Jarvis read the current screen and perform taps, typing, and scrolling when you ask for help on your phone. Banking, payment, wallet, authenticator, and password apps are blocked in code.</string>
+    <string name="accessibility_service_label">Jarvis</string>
+    <string name="notification_channel_name">Jarvis</string>
+    <string name="notification_title">Jarvis</string>
+    <string name="notification_listening">listening for hey jarvis</string>
+    <string name="notification_working">working on your request</string>
+    <string name="notification_action_stop">Stop</string>
+    <string name="status_standby">standby</string>
+    <string name="status_listening">listening</string>
+    <string name="status_thinking">thinking</string>
+    <string name="status_speaking">speaking</string>
+    <string name="status_add_key">add your api key in settings</string>
+    <string name="nav_settings">settings</string>
+    <string name="nav_back">back</string>
+</resources>
