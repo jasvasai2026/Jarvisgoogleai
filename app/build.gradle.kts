@@ -8,14 +8,20 @@ plugins {
   alias(libs.plugins.google.services)
 }
 
+val ciAndroidApi = providers.gradleProperty("ciAndroidApi").orNull?.toIntOrNull()
+
 android {
   namespace = "com.jarvis.assistant"
-  compileSdk { version = release(37) { minorApiLevel = 0 } }
+  if (ciAndroidApi != null) {
+    compileSdk = ciAndroidApi
+  } else {
+    compileSdk { version = release(37) { minorApiLevel = 0 } }
+  }
 
   defaultConfig {
     applicationId = "com.jarvis.assistant"
     minSdk = 26
-    targetSdk = 37
+    targetSdk = ciAndroidApi ?: 37
     versionCode = 1
     versionName = "1.0"
 
